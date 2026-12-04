@@ -463,3 +463,14 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-l
 .dash-xp .xp-line{margin-bottom:6px}
 .sec-h{display:flex;align-items:baseline;justify-content:space-between;margin:22px 2px 10px}
 .sec-h h2{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:700}
+
+/* Stage 4: calmer habit rows. Labels read as one quiet line; only tappable or status labels keep a box. */
+.q .qmeta{gap:3px 14px}
+.q .qmeta .tag{border:0;background:none;padding:0;text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:500;color:var(--mute)}
+.q .qmeta .tag.xp{color:var(--accent2);font-weight:600}
+.q .qmeta .tag.fire{color:var(--ink)}
+.q .qmeta .tag.good{color:var(--good)}
+.q .qmeta .tag.bad{color:var(--bad)}
+.q .qmeta .tag.js{border:1px solid var(--accent-line);background:var(--accent-soft);color:var(--accent2);padding:1px 8px;border-radius:5px;font-weight:600}
+.dash-acts{display:flex;gap:8px;margin-top:14px}
+.dash-acts .btn{flex:1}
