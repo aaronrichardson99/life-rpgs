@@ -504,3 +504,23 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-l
 .vid{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;margin-top:12px;padding:10px 12px;border-radius:var(--r-sm);border:1px solid var(--accent-line);background:var(--accent-soft);color:var(--ink)}
 .vid span{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
 .vid b{font-size:16px}
+
+/* Urgency */
+.urg{border-color:var(--accent-line)}
+.ukick{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--accent2)}
+.ubig{font-size:34px;font-weight:700;line-height:1.1;margin-top:6px}
+.ubig small{font-size:14px;color:var(--mute);font-weight:600;margin-left:4px}
+.ubar{position:relative;height:8px;border-radius:4px;background:var(--panel3);margin:8px 0 4px}
+.ubar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--accent)}
+.ubar b{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--good)}
+.uline{font-size:14px;color:var(--mute);margin-top:6px}.uline b{color:var(--ink)}.uline b.up{color:var(--good)}
+.uh{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:14px 0 6px}
+.urow{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.ubtn{width:26px;height:26px;flex:none;border-radius:7px;border:2px solid var(--line2);background:none}
+.ucount{font-weight:700;font-size:13.5px;color:var(--mute);white-space:nowrap}
+.ucount.soon{color:var(--accent2)}
+.ucount.late{color:var(--bad)}
+.uweek{font-size:14px;padding:6px 0;border-top:1px solid var(--line)}
+/* Vision, line of the day */
+.vhz{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2)}
+.vbig{font-size:21px;font-weight:700;line-height:1.3;margin-top:6px}
