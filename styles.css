@@ -524,3 +524,10 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-l
 /* Vision, line of the day */
 .vhz{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2)}
 .vbig{font-size:21px;font-weight:700;line-height:1.3;margin-top:6px}
+
+/* Four Laws */
+.laws{border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 12px;margin:10px 0 12px;background:var(--panel2)}
+.laws.empty{display:block;width:100%;text-align:left;color:var(--accent2);font-weight:600;border-style:dashed;background:none}
+.laws-h{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);margin-bottom:4px}
+.law{font-size:14px;padding:5px 0;border-top:1px solid var(--line)}.law:first-of-type{border-top:0}
+.law span{display:block;font-size:11.5px;font-weight:700;color:var(--mute)}
