@@ -531,3 +531,10 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent-l
 .laws-h{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);margin-bottom:4px}
 .law{font-size:14px;padding:5px 0;border-top:1px solid var(--line)}.law:first-of-type{border-top:0}
 .law span{display:block;font-size:11.5px;font-weight:700;color:var(--mute)}
+/* Sick / holiday mode */
+.panel.rest{border-color:#2c4a63;background:linear-gradient(180deg,#132235,var(--panel))}
+.panel.rest .ukick{color:#7fb6e6}
+.rest-big{font-size:19px;font-weight:700;margin:4px 0 6px}
+.rest-keep{max-height:38vh;overflow:auto;border:1px solid var(--line);border-radius:10px;padding:4px 12px}
+.rest-keep input{width:20px;height:20px;accent-color:var(--accent,#ec6a2c)}
+.dash-acts{flex-wrap:wrap}
