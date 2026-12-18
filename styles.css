@@ -767,3 +767,4 @@ html[data-skin] .banner *{color:var(--ink)}
 .tl-row.block .tl-time{color:var(--ink,#111)}
 .tl-steps{margin:6px 0 0;padding-left:20px}
 .tl-steps li{padding:2px 0}
+.today-links .btn{flex:1 1 40%;white-space:nowrap}
